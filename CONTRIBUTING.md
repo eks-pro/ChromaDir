@@ -5,4 +5,5 @@
 3. Test on a supported Windows version.
 4. Verify install, Explorer registration, folder creation, icon creation, and uninstall.
 5. Do not commit generated release binaries, secrets, certificates, or private test data.
-6. Submit a pull request with a clear description and test results.
+6. Create feature branches from `main`; do not submit changes directly to `master`.
+7. Submit pull requests targeting `main`, with a clear description and test results.

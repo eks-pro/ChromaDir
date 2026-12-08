@@ -8,7 +8,7 @@ PublisherSupportUrl: https://github.com/eks-pro/ChromaDir/issues
 PackageName: ChromaDir
 PackageUrl: https://github.com/eks-pro/ChromaDir
 License: MIT
-LicenseUrl: https://github.com/eks-pro/ChromaDir/blob/master/LICENSE
+LicenseUrl: https://github.com/eks-pro/ChromaDir/blob/main/LICENSE
 ShortDescription: Create Windows folders with custom icon text and color from Explorer.
 Description: ChromaDir adds a New Custom Folder command to Windows Explorer.
 Moniker: chromadir
