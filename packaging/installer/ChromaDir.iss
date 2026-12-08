@@ -3,6 +3,10 @@
 AppId={{D9F21A9F-7ED5-4CC2-9D6F-8BF0C4E62B1B}
 AppName=ChromaDir
 AppVersion=0.1.0
+AppPublisher=eks-pro
+AppPublisherURL=https://github.com/eks-pro/ChromaDir
+AppSupportURL=https://github.com/eks-pro/ChromaDir/issues
+LicenseFile=..\..\EULA.md
 DefaultDirName={localappdata}\Programs\ChromaDir
 DefaultGroupName=ChromaDir
 OutputBaseFilename=ChromaDir.Setup
