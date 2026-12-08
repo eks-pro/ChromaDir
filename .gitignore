@@ -1,0 +1,9 @@
+*.pfx
+*.p12
+*.cer
+*.exe
+*.msi
+*.zip
+bin/
+obj/
+.vs/
