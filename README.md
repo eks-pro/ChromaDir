@@ -1,6 +1,6 @@
-# PromptScope Custom Folder
+# ChromaDir
 
-PromptScope adds a **New Custom Folder** command to Windows Explorer. Users choose the folder name, icon text, and color; the tool creates the folder with a matching Windows icon.
+ChromaDir adds a **New Custom Folder** command to Windows Explorer. Users choose the folder name, icon text, and color; ChromaDir creates the folder with a matching Windows icon.
 
 ## Install for testing
 
@@ -16,7 +16,7 @@ The supported public-release path is:
 
 1. Build and test the signed installer.
 2. Publish the installer and checksums as a GitHub Release.
-3. Replace the placeholders in `packaging\winget\PromptScope.CustomFolder.yaml`.
+3. Update the manifests in `packaging\winget` with the release URL and checksum.
 4. Validate and submit the manifest to `microsoft/winget-pkgs`.
 
 See `docs\RELEASE.md` for the complete release checklist.

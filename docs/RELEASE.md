@@ -2,10 +2,10 @@
 
 ## Before the first release
 
-1. Create a public GitHub repository named `PromptScope-CustomFolder`.
+1. Use the public GitHub repository `eks-pro/ChromaDir`.
 2. Replace the placeholder publisher identity in the WinGet manifests.
 3. Review the MIT license copyright holder.
-4. Install Inno Setup and compile `packaging\installer\PromptScope.iss`.
+4. Install Inno Setup and compile `packaging\installer\ChromaDir.iss`.
 5. Test the installer in a clean Windows VM or Windows Sandbox.
 6. Verify install, right-click menu, custom folder creation, icon rendering, and uninstall.
 7. Sign the installer with a trusted code-signing certificate.
@@ -20,7 +20,7 @@
 Generate the checksum with:
 
 ```powershell
-Get-FileHash .\PromptScope.CustomFolder.Setup.exe -Algorithm SHA256
+Get-FileHash .\ChromaDir.Setup.exe -Algorithm SHA256
 ```
 
 ## WinGet submission

@@ -1,11 +1,11 @@
 ; Compile with Inno Setup after reviewing the publisher identity and install scope.
 [Setup]
 AppId={{D9F21A9F-7ED5-4CC2-9D6F-8BF0C4E62B1B}
-AppName=PromptScope Custom Folder
+AppName=ChromaDir
 AppVersion=0.1.0
-DefaultDirName={localappdata}\Programs\PromptScope Custom Folder
-DefaultGroupName=PromptScope Custom Folder
-OutputBaseFilename=PromptScope.CustomFolder.Setup
+DefaultDirName={localappdata}\Programs\ChromaDir
+DefaultGroupName=ChromaDir
+OutputBaseFilename=ChromaDir.Setup
 Compression=lzma
 SolidCompression=yes
 PrivilegesRequired=lowest

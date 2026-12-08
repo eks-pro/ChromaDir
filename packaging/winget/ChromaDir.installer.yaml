@@ -1,10 +1,10 @@
 # Template only. Requires a real GitHub Release installer URL and SHA256.
-PackageIdentifier: YOUR_GITHUB_USERNAME.PromptScope.CustomFolder
+PackageIdentifier: eks-pro.ChromaDir
 PackageVersion: 0.1.0
 InstallerType: inno
 Installers:
 - Architecture: x64
-  InstallerUrl: https://github.com/YOUR_GITHUB_USERNAME/PromptScope-CustomFolder/releases/download/v0.1.0/PromptScope.CustomFolder.Setup.exe
+  InstallerUrl: https://github.com/eks-pro/ChromaDir/releases/download/v0.1.0/ChromaDir.Setup.exe
   InstallerSha256: REPLACE_WITH_SHA256
   InstallerSwitches:
     Silent: /VERYSILENT /SUPPRESSMSGBOXES /NORESTART

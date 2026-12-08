@@ -1,0 +1,23 @@
+# Default-locale manifest template. Replace every YOUR_* value before submitting.
+PackageIdentifier: eks-pro.ChromaDir
+PackageVersion: 0.1.0
+PackageLocale: en-US
+Publisher: YOUR_PUBLISHER_NAME
+PublisherUrl: https://github.com/eks-pro
+PublisherSupportUrl: https://github.com/eks-pro/ChromaDir/issues
+PackageName: ChromaDir
+PackageUrl: https://github.com/eks-pro/ChromaDir
+License: MIT
+LicenseUrl: https://github.com/eks-pro/ChromaDir/blob/master/LICENSE
+ShortDescription: Create Windows folders with custom icon text and color from Explorer.
+Description: ChromaDir adds a New Custom Folder command to Windows Explorer.
+Moniker: chromadir
+Tags:
+- windows
+- explorer
+- folders
+- customization
+ReleaseNotes: Initial public release.
+ReleaseNotesUrl: https://github.com/eks-pro/ChromaDir/releases/tag/v0.1.0
+ManifestType: defaultLocale
+ManifestVersion: 1.9.0

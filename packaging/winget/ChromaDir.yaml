@@ -1,5 +1,5 @@
 # Version manifest template. Replace every YOUR_* value before submitting.
-PackageIdentifier: YOUR_GITHUB_USERNAME.PromptScope.CustomFolder
+PackageIdentifier: eks-pro.ChromaDir
 PackageVersion: 0.1.0
 DefaultLocale: en-US
 ManifestType: version
