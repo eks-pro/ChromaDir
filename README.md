@@ -2,6 +2,12 @@
 
 ChromaDir adds a **New Custom Folder** command to Windows Explorer. Users choose the folder name, icon text, and color; ChromaDir creates the folder with a matching Windows icon.
 
+## Preview
+
+Here is an example of the colored folders created by ChromaDir:
+
+![ChromaDir folders preview](docs/images/chromadir-preview.png)
+
 ## Install for testing
 
 Run `packaging\installer\Install-User.ps1` from PowerShell. This registers the command for the current Windows user only. Restart Windows Explorer if the menu does not appear immediately.
