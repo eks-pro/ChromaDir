@@ -10,6 +10,8 @@
 6. Verify install, right-click menu, custom folder creation, icon rendering, and uninstall.
 7. Sign the installer with a trusted code-signing certificate.
 
+Generated `.custom-folder.ico` and `desktop.ini` files are marked Hidden, System, and Read-only. Do not use NTFS delete-deny ACLs by default because they interfere with folder moves, cleanup, and uninstall.
+
 ## GitHub release
 
 1. Create a tag such as `v0.1.0`.

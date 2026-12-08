@@ -10,6 +10,8 @@ Run `packaging\installer\Install-User.ps1` from PowerShell. This registers the c
 
 Right-click an empty area inside a folder or on the desktop, choose **Show more options** if needed, then choose **New Custom Folder**.
 
+ChromaDir marks each generated icon and `desktop.ini` as Hidden, System, and Read-only to reduce accidental deletion. These attributes are not an absolute security boundary; administrators and tools that show protected files can still remove them.
+
 ## Distribution
 
 The supported public-release path is:
