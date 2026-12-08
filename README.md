@@ -29,6 +29,10 @@ The supported public-release path is:
 
 See `docs\RELEASE.md` for the complete release checklist.
 
+## Legal and privacy
+
+Review the [EULA](EULA.md), [disclaimers](DISCLAIMER.md), [privacy notice](PRIVACY.md), [support policy](SUPPORT.md), and [third-party notices](NOTICE.md) before using or distributing ChromaDir.
+
 ## Security
 
 The installer is user-scoped by default. It writes only the Explorer context-menu registration for the current user and does not require administrator rights. Review `SECURITY.md` before publishing.
